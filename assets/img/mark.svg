@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FireDefense mark">
+  <title>FireDefense</title>
+  <desc>A water droplet enclosing a flame, symbolizing sprinkler protection against fire.</desc>
+
+  <defs>
+    <linearGradient id="dropletFill" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#3DD9D8"/>
+      <stop offset="100%" stop-color="#0E9A99"/>
+    </linearGradient>
+
+    <linearGradient id="flameFill" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFC25A"/>
+      <stop offset="55%" stop-color="#FF8A3D"/>
+      <stop offset="100%" stop-color="#FF3D2E"/>
+    </linearGradient>
+
+    <radialGradient id="flameGlow" cx="0.5" cy="0.65" r="0.55">
+      <stop offset="0%" stop-color="#FFD27A" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#FF8A3D" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+
+  <!--
+    Droplet path: classic teardrop. Pointed top at (256, 56), bottom circle radius 128 centered at (256, 360).
+    Width tapers smoothly using cubic curves.
+  -->
+  <path d="
+    M 256 56
+    C 256 56, 144 200, 144 320
+    A 112 112 0 0 1 368 320
+    C 368 200, 256 56, 256 56
+    Z"
+    fill="url(#dropletFill)"
+    stroke="#14C2C1"
+    stroke-width="10"
+    stroke-linejoin="round"/>
+
+  <!--
+    Flame inside the droplet, vertically biased toward the lower bulb.
+    Three-tongue flame with smooth bezier curves.
+  -->
+  <g transform="translate(256 360)">
+    <ellipse cx="0" cy="0" rx="78" ry="92" fill="url(#flameGlow)"/>
+
+    <path d="
+      M 0 -72
+      C 32 -52, 56 -18, 56 18
+      C 56 50, 36 76, 12 80
+      C 28 64, 30 44, 18 30
+      C 18 50, 4 60, -8 56
+      C -20 50, -22 32, -10 22
+      C -22 26, -38 42, -42 22
+      C -46 6, -28 -22, -10 -38
+      C -2 -46, 0 -60, 0 -72
+      Z"
+      fill="url(#flameFill)"/>
+
+    <path d="
+      M 0 -36
+      C 14 -22, 22 -4, 18 16
+      C 14 30, 0 38, -10 30
+      C -2 22, 0 10, -6 0
+      C -6 12, -14 18, -22 12
+      C -28 6, -22 -8, -12 -14
+      C -8 -22, -4 -30, 0 -36
+      Z"
+      fill="#FFD27A"
+      opacity="0.85"/>
+  </g>
+</svg>
