@@ -1,1 +1,1 @@
-FireDefense redesign preview (Astro build snapshot). Served as a static site on DO App Platform.
+FireDefense redesign preview built for the /v1 sub-path (asset paths prefixed with /v1).
